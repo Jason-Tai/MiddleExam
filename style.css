@@ -1,0 +1,284 @@
+*{
+    box-sizing: border-box;
+    /*置中*/
+    margin: 0px auto;
+}
+body{
+    background-color: #c0c0c0;
+    margin: 0px;
+}
+
+header{
+    background-color: #c0c0c0;
+    color: white;
+    text-align: center;
+    margin: 0px;
+    padding: 20px;
+}
+a {
+  color: #303030; 
+  text-decoration: none; 
+}
+nav{
+    background-color: #606060;
+    text-align: center;
+    font-family: Arial;
+}
+nav a{
+    padding: 14px 16px;
+    display: inline-block;
+}
+
+nav a:hover{
+    background-color: #303030;
+    color: #c0c0c0;
+	font-style: italic;
+    transition: transform 0.7s ease;
+    transform: scale(1.2);
+}
+.slogsn {
+    transition: transform 0.7s ease; 
+    display: inline-block;           
+}
+.slogan:hover {
+    transform: scale(1.1);        
+}
+
+.pic-row img{            
+    gap: 1%;                   
+    align-items: center;      
+}
+.pic-row img {
+    height: auto;              
+    border-radius: 20px;     
+}
+
+footer{
+    background-color: #606060;
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+    margin-top: 20px;
+}
+.card{
+    background-image: url(image/background.jpg);
+    background-size: cover;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    text-align: center;
+}
+main{
+    width: 77%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+    grid-auto-flow: row;
+    grid-gap: 9px;
+}
+main > :nth-child(1) {
+    grid-area:1/1/2/2;
+}
+main > :nth-child(2) {
+    grid-area:1/2/2/4;  
+}
+main > :nth-child(3) {
+    grid-area:2/1/3/4;
+}
+main > :nth-child(4) {
+    grid-area: 3/1/4/4; /* 第三行，跨三列 */
+}
+main > :nth-child(5) {
+    grid-area:4/1/5/3;
+}
+main > :nth-child(6) {
+    grid-area:4/3/5/4; 
+}
+main > :nth-child(7) {
+    grid-area:5/1/6/2; 
+}
+main > :nth-child(8) {
+    grid-area:5/2/6/4; 
+}
+main > :nth-child(9) {
+    grid-area:6/1/7/4; 
+}
+.icons {
+  font-size:33px;
+  display: flex;
+  gap: 67px;      
+  align-items: center;
+  justify-content: center;
+  max-width: 200px;
+}
+ul{
+  width: 500px;
+  padding: 20px;
+  list-style-type: none;
+  }
+li{
+    margin: 3px;
+    width: 80px;
+    height: 20px;
+    border-left-style: solid;
+    border-left-color: #303030;
+}
+.pro-java{
+    animation: bar1 2s ease-out forwards;
+    border-right-width: 0px;
+}
+.pro-java::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-c{
+    animation: bar2 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-c::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-python{
+    animation: bar3 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-python::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-analyze{
+    animation: bar4 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-analyze::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-create{
+    animation: bar5 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-create::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-communicate{
+    animation: bar6 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-communicate::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-study{
+    animation: bar7 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-study::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+.pro-resilience{
+    animation: bar8 2s ease-out forwards;
+    border-left-width: 0px;
+}
+.pro-resilience::after{
+    display: inline;
+    font-size: 15px;
+    font-weight: bold;
+    position: absolute;
+    left: 90px;
+}
+
+.skill-category {
+    border-left: none;
+    text-align: center;
+    position: static;       
+    margin-top: 10px;
+}
+
+@keyframes bar1{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 150px;
+    }
+}
+@keyframes bar2{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 30px;
+    }
+}
+@keyframes bar3{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 200px;
+    }
+}
+@keyframes bar4{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 210px;
+    }
+}
+@keyframes bar5{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 190px;
+    }
+}
+@keyframes bar6{
+    from{
+        border-left-width: 200px;
+    }
+    to{
+        border-left-width: 200px;
+    }
+}
+@keyframes bar7{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 160px;
+    }
+}
+@keyframes bar8{
+    from{
+        border-left-width: 0px;
+    }
+    to{
+        border-left-width: 220px;
+    }
+}
